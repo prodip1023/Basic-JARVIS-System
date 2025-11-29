@@ -1,0 +1,8 @@
+SpeechRecognition==3.14.3
+# pyttsx3==2.90 # deprecated due to issues on macOS
+wikipedia
+pyaudio==0.2.11
+pyobjc
+pyobjc-framework-AVFoundation
+python-dotenv
+google-generativeai==0.8.4

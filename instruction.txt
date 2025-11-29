@@ -1,0 +1,24 @@
+# 1. Install Xcode tools
+xcode-select --install
+
+# 2. Install Homebrew (if needed)
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# 3. Install Python (optional but recommended)
+brew install python@3.11
+
+# 4. Create venv
+python3 -m venv ~/projects/jarvis_env
+source ~/projects/jarvis_env/bin/activate
+pip install --upgrade pip setuptools wheel
+
+# 5. Install main packages
+pip install SpeechRecognition==3.14.3 pyttsx3==2.90 wikipedia
+
+# 6. Install PortAudio and PyAudio
+brew install portaudio
+# set paths (choose the right one for your brew prefix; you can run `brew --prefix` to confirm)
+export CPATH="$(brew --prefix)/include:$CPATH"
+export LIBRARY_PATH="$(brew --prefix)/lib:$LIBRARY_PATH"
+pip install pyaudio
+# if needed: pip install pyaudio==0.2.11
